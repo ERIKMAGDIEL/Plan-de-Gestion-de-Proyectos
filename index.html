@@ -316,28 +316,183 @@
 
     <p><strong>Total Estimado del Proyecto: 840 horas.</strong></p>
 
-    <!-- 6. Recursos -->
-    <h2 class="section-title">6. Recursos del Proyecto</h2>
-    <p>Recursos humanos, técnicos y materiales requeridos.</p>
+   <!-- 6. Recursos del Proyecto -->
+<h2 class="section-title">6. Recursos del Proyecto</h2>
 
-    <!-- 7. Riesgos -->
-    <h2 class="section-title">7. Gestión de Riesgos</h2>
-    <p>Identificación y mitigación.</p>
+<h3>6.1 Recursos Humanos</h3>
+<p>El proyecto requiere un conjunto específico de roles para garantizar el desarrollo exitoso del sistema.</p>
+<ul>
+    <li><strong>Project Manager:</strong> Planificación, seguimiento, comunicación con el cliente.</li>
+    <li><strong>Desarrolladores Mobile (Flutter):</strong> Implementación de la app Android/iOS.</li>
+    <li><strong>Desarrolladores Backend:</strong> Implementación de la API REST y lógica de negocio.</li>
+    <li><strong>Responsable de Base de Datos:</strong> Diseño y mantenimiento de SQL Server.</li>
+    <li><strong>QA Tester:</strong> Pruebas funcionales, integración y regresión.</li>
+    <li><strong>Cliente – Preceptor HVU:</strong> Valida funcionalidad, aprueba entregables.</li>
+</ul>
 
-    <!-- 8. Comunicación -->
-    <h2 class="section-title">8. Comunicación y Cambios</h2>
-    <p>Plan de comunicación con Preceptor y equipo.</p>
+<h3>6.2 Recursos Técnicos</h3>
+<ul>
+    <li>Computadoras con VS Code, Android Studio y herramientas de diseño.</li>
+    <li>Dispositivos móviles Android e iOS para pruebas reales.</li>
+    <li>Servidor para alojar la API y base de datos SQL Server.</li>
+    <li>Conexión estable a Internet / Red ULV.</li>
+    <li>Repositorios en GitHub para control de versiones.</li>
+    <li>Herramientas de pruebas HTTP: Postman o Insomnia.</li>
+</ul>
 
-    <!-- 9. Seguimiento -->
-    <h2 class="section-title">9. Seguimiento y Criterios de Aceptación</h2>
-    <p>El proyecto se acepta cuando cumple el SRS y el Preceptor aprueba.</p>
+<h3>6.3 Recursos Materiales y de Apoyo</h3>
+<ul>
+    <li>Acceso a las instalaciones del HVU para pruebas piloto.</li>
+    <li>Lineamientos institucionales y documentación académica.</li>
+    <li>Material audiovisual para pruebas y demostraciones.</li>
+</ul>
 
-    <!-- 10. Cierre -->
-    <h2 class="section-title">10. Cierre del Proyecto</h2>
-    <p>El proyecto se considera finalizado cuando el Preceptor valide el sistema, las pruebas UAT estén aprobadas,
-la aplicación funcione correctamente en Android e iOS, y la entrega oficial se realice en diciembre de 2025.</p>
 
-    <hr>
+<!-- 7. Gestión de Riesgos -->
+<h2 class="section-title">7. Gestión de Riesgos</h2>
+
+<h3>7.1 Identificación y Evaluación de Riesgos</h3>
+<p>Los riesgos más relevantes para el proyecto son los siguientes:</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Riesgo</th>
+            <th>Probabilidad</th>
+            <th>Impacto</th>
+            <th>Mitigación</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>R1</td>
+            <td>Retrasos por carga académica del equipo.</td>
+            <td>Media</td>
+            <td>Alta</td>
+            <td>Planificación anticipada, uso de hitos, priorizar módulos críticos.</td>
+        </tr>
+        <tr>
+            <td>R2</td>
+            <td>Errores en la integración App–API.</td>
+            <td>Media</td>
+            <td>Media</td>
+            <td>Pruebas tempranas, endpoints documentados, ambiente de staging.</td>
+        </tr>
+        <tr>
+            <td>R3</td>
+            <td>Poca disponibilidad del Preceptor para validaciones.</td>
+            <td>Media</td>
+            <td>Alta</td>
+            <td>Reuniones programadas, demostraciones breves, validaciones parciales.</td>
+        </tr>
+        <tr>
+            <td>R4</td>
+            <td>Problemas con SQL Server institucional.</td>
+            <td>Baja</td>
+            <td>Alta</td>
+            <td>Ambiente local de respaldo, scripts de restauración, contacto con TI.</td>
+        </tr>
+        <tr>
+            <td>R5</td>
+            <td>Dificultades de usabilidad para estudiantes.</td>
+            <td>Media</td>
+            <td>Media</td>
+            <td>Pruebas piloto, ajustes en diseño, tutorial dentro de la app.</td>
+        </tr>
+    </tbody>
+</table>
+
+<h3>7.2 Estrategias Generales de Mitigación</h3>
+<ul>
+    <li>Revisiones continuas del avance con el cliente.</li>
+    <li>Uso de control de versiones para evitar pérdida de progreso.</li>
+    <li>Pruebas constantes para detectar errores oportunamente.</li>
+    <li>Documentación clara para evitar malentendidos.</li>
+</ul>
+
+
+<!-- 8. Comunicación y Cambios -->
+<h2 class="section-title">8. Comunicación y Cambios</h2>
+
+<h3>8.1 Gestión de Cambios</h3>
+<p>
+    Cualquier modificación al alcance, cronograma o funcionalidad deberá registrarse como 
+    <strong>Solicitud de Cambio</strong>, evaluando:
+</p>
+<ul>
+    <li>Impacto en tiempo y esfuerzo.</li>
+    <li>Impacto en los módulos ya desarrollados.</li>
+    <li>Aprobación del Project Manager.</li>
+    <li>Aprobación del Preceptor si afecta funcionalidad clave.</li>
+</ul>
+
+<h3>8.2 Plan de Comunicación</h3>
+<p>La comunicación será clara, periódica y coordinada entre el equipo y el cliente.</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Tipo de comunicación</th>
+            <th>Frecuencia</th>
+            <th>Participantes</th>
+            <th>Medio</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Reunión interna del equipo</td>
+            <td>Semanal</td>
+            <td>Desarrolladores, QA, PM</td>
+            <td>Presencial / Videollamada</td>
+        </tr>
+        <tr>
+            <td>Revisión con el Preceptor (cliente)</td>
+            <td>Quincenal o según disponibilidad</td>
+            <td>PM, Preceptor</td>
+            <td>HVU presencial / Google Meet</td>
+        </tr>
+        <tr>
+            <td>Informe de avances</td>
+            <td>Al finalizar cada fase</td>
+            <td>PM, Coordinación Académica</td>
+            <td>Correo institucional</td>
+        </tr>
+        <tr>
+            <td>Reporte de incidencias</td>
+            <td>Según ocurran</td>
+            <td>QA, Desarrolladores</td>
+            <td>GitHub Issues / Mensajería</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<!-- 9. Seguimiento y Criterios de Aceptación -->
+<h2 class="section-title">9. Seguimiento y Criterios de Aceptación</h2>
+
+<h3>9.1 Seguimiento del Proyecto</h3>
+<p>El seguimiento operativo del proyecto incluye:</p>
+<ul>
+    <li>Uso de GitHub para control de versiones y tareas.</li>
+    <li>Revisión de hitos al final de cada fase.</li>
+    <li>Pruebas continuas de cada módulo desarrollado.</li>
+    <li>Actualización del cronograma según progreso real.</li>
+    <li>Validación constante con el Preceptor (cliente).</li>
+</ul>
+
+<h3>9.2 Criterios de Aceptación</h3>
+<p>El proyecto se considera aceptado cuando:</p>
+<ul>
+    <li>Todas las funcionalidades del SRS están implementadas.</li>
+    <li>No existen defectos críticos abiertos.</li>
+    <li>La app funciona correctamente en Android e iOS.</li>
+    <li>El Preceptor valida y aprueba las pruebas UAT.</li>
+    <li>La documentación completa está entregada.</li>
+    <li>Se realiza el despliegue final en <strong>diciembre de 2025</strong>.</li>
+    <li>El Preceptor aprueba formalmente la versión final del sistema.</li>
+</ul>
+
     <p class="small-note">
         Plan de Gestión de Proyectos – App Gestión Dormitorios HVU-ULV, Versión 1.0 – 2025.
     </p>
