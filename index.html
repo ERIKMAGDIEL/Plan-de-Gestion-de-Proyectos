@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Plan de Gestión de Proyectos - App Gestión Dormitorios HVU-ULV</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Plan de Gestión de Proyectos para la App Gestión Dormitorios HVU-ULV">
+    <meta name="author" content="Equipo DUMAG Desarrolladora">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 2rem 10%;
+            background-color: #f9f9f9;
+            color: #222;
+        }
+        h1, h2, h3, h4 {
+            color: #222;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 0.2rem;
+        }
+        .subtitle, .date, .authors {
+            text-align: center;
+            margin: 0.15rem 0;
+        }
+        hr {
+            margin: 2rem 0;
+        }
+        p {
+            margin-bottom: 0.6rem;
+        }
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 0.6rem;
+        }
+        .section-title {
+            margin-top: 2.5rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: #ffffff;
+        }
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 0.5rem;
+            vertical-align: top;
+        }
+        thead tr {
+            background: #eaeaea;
+        }
+        th {
+            text-align: left;
+        }
+        .small-note {
+            font-size: 0.9rem;
+            color: #555;
+        }
+        .tag {
+            display: inline-block;
+            background: #eee;
+            border-radius: 4px;
+            padding: 0.1rem 0.4rem;
+            font-size: 0.85rem;
+            margin-right: 0.3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Portada -->
+    <h1>Plan de Gestión de Proyectos</h1>
+    <p class="subtitle">App Gestión Dormitorios HVU-ULV</p>
+    <p class="authors"><strong>Proyecto Final – Arquitectura y Calidad de Software</strong></p>
+    <p class="date">Versión 1.0 – 2025</p>
+
+    <hr>
+
+    <!-- 1. Introducción -->
+    <h2 class="section-title">1. Introducción</h2>
+
+    <h3>1.1 Propósito del Documento</h3>
+    <p>
+        El presente documento define el <strong>Plan de Gestión de Proyectos</strong> para el desarrollo de la
+        aplicación móvil <strong>Gestión Dormitorios HVU-ULV</strong>.  
+        Su objetivo es describir cómo se planifica, ejecuta, monitorea y cierra el proyecto, 
+        considerando cronograma, recursos, riesgos, roles, entregables y criterios de éxito.
+    </p>
+
+    <h3>1.2 Descripción General del Proyecto</h3>
+    <p>
+        La App Gestión Dormitorios HVU-ULV es una solución móvil para el 
+        <strong>Hogar de Varones Universitarios (HVU)</strong> de la Universidad Linda Vista.  
+        Permite administrar asistencia a cultos/actividades, evaluaciones de limpieza, reportes disciplinarios,
+        amonestaciones y gestión de monitores.
+    </p>
+    <p>
+        El sistema está compuesto por:
+    </p>
+    <ul>
+        <li>Aplicación móvil desarrollada en <strong>Flutter</strong> para <strong>Android e iOS</strong>.</li>
+        <li>API REST desarrollada en <strong>Node.js/Express</strong>.</li>
+        <li>Base de datos relacional en <strong>SQL Server</strong>.</li>
+    </ul>
+
+    <h3>1.3 Alcance del Plan</h3>
+    <p>
+        Este plan cubre la gestión del proyecto desde la definición de requisitos hasta el despliegue 
+        académico de la versión estable en <strong>diciembre de 2025</strong>, incluyendo:
+    </p>
+    <ul>
+        <li>Planificación del trabajo y del cronograma.</li>
+        <li>Asignación de roles y responsabilidades.</li>
+        <li>Gestión de recursos humanos, técnicos y materiales.</li>
+        <li>Gestión de riesgos y cambios.</li>
+        <li>Monitoreo del avance y control de calidad.</li>
+        <li>Cierre del proyecto y lecciones aprendidas.</li>
+    </ul>
+
+    <h3>1.4 Referencias</h3>
+    <ul>
+        <li>Especificación de Requisitos de Software (SRS) – App Gestión Dormitorios HVU-ULV.</li>
+        <li>Diseño de Arquitectura de Software – App Gestión Dormitorios HVU-ULV.</li>
+        <li>Plan de Pruebas – App Gestión Dormitorios HVU-ULV.</li>
+        <li>Plan de Gestión de Configuración – App Gestión Dormitorios HVU-ULV.</li>
+        <li>Guías de gestión de proyectos basadas en buenas prácticas (PMBOK, adaptadas a contexto académico).</li>
+    </ul>
+
+    <!-- 2. Objetivos del Proyecto -->
+    <h2 class="section-title">2. Objetivos del Proyecto</h2>
+
+    <h3>2.1 Objetivo General</h3>
+    <p>
+        Diseñar, desarrollar y desplegar una aplicación móvil funcional para Android e iOS que permita al 
+        HVU administrar de forma centralizada la asistencia, limpieza, reportes y amonestaciones, 
+        brindando al <strong>Preceptor (cliente)</strong> y a los estudiantes una visión clara de la vida residencial.
+    </p>
+
+    <h3>2.2 Objetivos Específicos</h3>
+    <ul>
+        <li>Implementar una app móvil para estudiantes, monitores y preceptor.</li>
+        <li>Desarrollar el backend en Node.js/Express conectado a SQL Server institucional.</li>
+        <li>Garantizar autenticación y autorización por roles.</li>
+        <li>Implementar registro de asistencia mediante QR.</li>
+        <li>Digitalizar evaluaciones de limpieza, reportes y amonestaciones.</li>
+        <li>Realizar pruebas funcionales, integración y UAT en HVU.</li>
+        <li>Entregar la versión estable en <strong>diciembre 2025</strong>.</li>
+    </ul>
+
+    <!-- 3. Organización del Proyecto -->
+    <h2 class="section-title">3. Organización del Proyecto</h2>
+
+    <h3>3.1 Roles y Responsabilidades</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Rol</th>
+                <th>Descripción</th>
+                <th>Responsabilidades principales</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Cliente – Preceptor HVU</strong></td>
+                <td>Responsable administrativo del Hogar de Varones Universitarios.</td>
+                <td>
+                    <ul>
+                        <li>Definir necesidades y prioridades.</li>
+                        <li>Revisar requisitos.</li>
+                        <li>Aprobar prototipos.</li>
+                        <li>Participar en pruebas UAT.</li>
+                        <li>Aprobar despliegue final.</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>Project Manager</strong></td>
+                <td>Responsable de planificación y seguimiento.</td>
+                <td>
+                    <ul>
+                        <li>Gestionar cronograma.</li>
+                        <li>Coordinar equipo.</li>
+                        <li>Gestionar riesgos.</li>
+                        <li>Documentar avances.</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>Equipo Mobile (Flutter)</strong></td>
+                <td>Desarrollo de aplicación Android/iOS.</td>
+                <td>
+                    <ul>
+                        <li>Crear pantallas.</li>
+                        <li>Integrar API.</li>
+                        <li>Corrección de errores.</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>Backend (Node.js)</strong></td>
+                <td>Desarrollo de API y reglas de negocio.</td>
+                <td>
+                    <ul>
+                        <li>Implementar endpoints.</li>
+                        <li>Validaciones.</li>
+                        <li>Integración SQL Server.</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>BD (SQL Server)</strong></td>
+                <td>Diseño y mantenimiento.</td>
+                <td>
+                    <ul>
+                        <li>Crear esquemas.</li>
+                        <li>Garantizar integridad.</li>
+                    </ul>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+
+    <!-- 4. Alcance -->
+    <h2 class="section-title">4. Alcance del Proyecto</h2>
+
+    <h3>4.1 Entregables</h3>
+    <ul>
+        <li>SRS.</li>
+        <li>Arquitectura.</li>
+        <li>App móvil Android/iOS.</li>
+        <li>API REST.</li>
+        <li>Base de datos.</li>
+        <li>Plan de pruebas.</li>
+        <li>Manual de usuario.</li>
+        <li>Manual de mantenimiento.</li>
+        <li>Plan de gestión.</li>
+        <li>Versión final en diciembre 2025.</li>
+    </ul>
+
+    <!-- 5. Planificación y Cronograma -->
+    <h2 class="section-title">5. Planificación y Cronograma</h2>
+
+    <h3>5.1 Fases</h3>
+    <ul>
+        <li>Fase 1 – Requisitos</li>
+        <li>Fase 2 – Diseño</li>
+        <li>Fase 3 – Backend</li>
+        <li>Fase 4 – App móvil</li>
+        <li>Fase 5 – Pruebas</li>
+        <li>Fase 6 – Despliegue</li>
+    </ul>
+
+    <h3>5.2 Cronograma</h3>
+    <p>Basado en calendario académico de ULV.</p>
+
+    <!-- 🔹🔹🔹 CAMBIO REALIZADO — NUEVA SECCIÓN DE HORAS 🔹🔹🔹 -->
+
+    <h3>5.3 Horas Estimadas del Proyecto (Actualizado)</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Fase</th>
+                <th>Actividades</th>
+                <th>Horas Estimadas</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>1. Requerimientos y Análisis</strong></td>
+                <td>Reuniones con Preceptor, encuestas, elaboración del SRS.</td>
+                <td><strong>90 h</strong></td>
+            </tr>
+            <tr>
+                <td><strong>2. Diseño y Arquitectura</strong></td>
+                <td>Modelos de datos, arquitectura en 3 capas, endpoints, vistas.</td>
+                <td><strong>140 h</strong></td>
+            </tr>
+            <tr>
+                <td><strong>3. Backend (Node.js + SQL Server)</strong></td>
+                <td>API REST, seguridad, lógica de negocio, pruebas Postman.</td>
+                <td><strong>260 h</strong></td>
+            </tr>
+            <tr>
+                <td><strong>4. App Móvil (Flutter Android/iOS)</strong></td>
+                <td>Pantallas, navegación, consumo de API, QR, roles.</td>
+                <td><strong>260 h</strong></td>
+            </tr>
+            <tr>
+                <td><strong>5. Integración y Pruebas</strong></td>
+                <td>Integración API-App, QA, pruebas reales HVU.</td>
+                <td><strong>60 h</strong></td>
+            </tr>
+            <tr>
+                <td><strong>6. Documentación</strong></td>
+                <td>SRS, Arquitectura, Pruebas, Gestión, Manuales.</td>
+                <td><strong>50 h</strong></td>
+            </tr>
+            <tr>
+                <td><strong>7. Despliegue Final</strong></td>
+                <td>Builds Android/iOS, entrega, presentación.</td>
+                <td><strong>20 h</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p><strong>Total Estimado del Proyecto: 840 horas.</strong></p>
+
+    <!-- 6. Recursos -->
+    <h2 class="section-title">6. Recursos del Proyecto</h2>
+    <p>Recursos humanos, técnicos y materiales requeridos.</p>
+
+    <!-- 7. Riesgos -->
+    <h2 class="section-title">7. Gestión de Riesgos</h2>
+    <p>Identificación y mitigación.</p>
+
+    <!-- 8. Comunicación -->
+    <h2 class="section-title">8. Comunicación y Cambios</h2>
+    <p>Plan de comunicación con Preceptor y equipo.</p>
+
+    <!-- 9. Seguimiento -->
+    <h2 class="section-title">9. Seguimiento y Criterios de Aceptación</h2>
+    <p>El proyecto se acepta cuando cumple el SRS y el Preceptor aprueba.</p>
+
+    <!-- 10. Cierre -->
+    <h2 class="section-title">10. Cierre del Proyecto</h2>
+    <p>El proyecto se considera finalizado cuando el Preceptor valide el sistema, las pruebas UAT estén aprobadas,
+la aplicación funcione correctamente en Android e iOS, y la entrega oficial se realice en diciembre de 2025.</p>
+
+    <hr>
+    <p class="small-note">
+        Plan de Gestión de Proyectos – App Gestión Dormitorios HVU-ULV, Versión 1.0 – 2025.
+    </p>
+
+</body>
+</html>
